@@ -4,7 +4,7 @@ REST API ini merupakan implementasi tugas **LKM 1 – Pemrograman Antarmuka Apli
 
 ---
 
-## 👨‍💻 Informasi Mahasiswa
+## 👨‍💻 Data Diri
 
 | Item | Isi |
 |------|-----|
@@ -29,16 +29,6 @@ Sistem ini dirancang menggunakan arsitektur terstruktur dengan pemisahan antara:
 - **Models** → representasi tabel database
 - **Contexts** → akses dan manipulasi database
 - **Controllers** → endpoint API
-
----
-
-## 🧠 Alasan Pemilihan Domain
-
-Domain Event Ticketing dipilih karena:
-
-- Memiliki relasi antar tabel yang jelas (User, Event, Ticket, Order)
-- Mewakili kasus nyata dalam dunia industri
-- Cocok untuk implementasi CRUD dan REST API secara lengkap
 
 ---
 
