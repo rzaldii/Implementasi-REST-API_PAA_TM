@@ -1,0 +1,6 @@
+@PAA_TM1_HostAddress = http://localhost:5196
+
+GET {{PAA_TM1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
